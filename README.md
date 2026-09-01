@@ -22,7 +22,7 @@ public class linuxlemon256 {
   private String university = "浙江科技大学"
   private String roleOne = "学生"
   private String roleTwe = "AI全栈开发者"
-  //我可能支持getter,但肯定不支持setter
+  //我可能支持getter和setter
 }
 ```
 ## ✅ *point*
