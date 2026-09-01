@@ -46,7 +46,7 @@ public class linuxlemon256 {
 
 ## 🐛 Joke
 
-定期"跳动",心跳没了,别人可找过来可找不到
+定期"跳动",心跳没了,别人找过来可找不到
 
 ## 💬 Transmission
 
