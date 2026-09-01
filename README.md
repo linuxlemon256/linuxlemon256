@@ -7,16 +7,16 @@
 </div>
 
 # ❓ Who am I?
-## Maybe
-🐍
+## 🐍 Maybe
+
 ```python
   class linuxlemon256:
     def __init__(self):
       self.name = "linuxlemon256"
       self.age = 18
 ```
-## And
-☕
+## ☕ And
+
 ```java
 public class linuxlemon256 {
   private String university = "浙江科技大学"
@@ -24,10 +24,10 @@ public class linuxlemon256 {
   private String roleTwe = "AI全栈开发者"
 }
 ```
-### ✅ *point*
+## ✅ *point*
 > 热爱技术，学习 -> 复现 -> 添油加醋
 
-## Summary
+## 📦 Summary
 - 🧠 linuxlemon256
 - 📖 浙江科技大学
 - ✨ 正处在青春年华
