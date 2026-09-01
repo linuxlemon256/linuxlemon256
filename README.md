@@ -1,6 +1,6 @@
 <div align="center">
 
-# HI，这里是***linuxlemon256***
+# 🔍 HI，这里是***linuxlemon256***
 
 <samp>萍水相逢</samp>
 
@@ -8,6 +8,7 @@
 
 # Who am I?
 ## Maybe
+🐍
 ```python
   class linuxlemon256:
     def __init__(self):
@@ -15,6 +16,7 @@
       self.age = 18
 ```
 ## And
+☕
 ```java
 public class linuxlemon256 {
   private String university = "浙江科技大学"
@@ -39,7 +41,11 @@ public class linuxlemon256 {
 |---|---|---|
 | 彻查原理/瞄准为什么 | 保持好奇 | 你也行 |
 
-<samp>仍在学习中</samp>
+<samp> ⚡ 仍在学习中</samp>
+
+## Joke
+
+定期"跳动",心跳没了,别人可找过来可找不到
 
 ## Transmission
 
