@@ -1,16 +1,54 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**linuxlemon256/linuxlemon256** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# HI，这里是***linuxlemon256***
 
-Here are some ideas to get you started:
+<samp>萍水相逢</samp>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+</div>
+
+# Who am I?
+## Maybe
+```python
+  class linuxlemon256:
+    def __init__(self):
+      self.name = "linuxlemon256"
+      self.age = 18
+```
+## And
+```java
+public class linuxlemon256 {
+  private String university = "浙江科技大学"
+  private String roleOne = "学生"
+  private String roleTwe = "AI全栈开发者"
+}
+```
+### *point*
+> 热爱技术，学习 -> 复现 -> 添油加醋
+
+## Summary
+- 🧠 linuxlemon256
+- 📖 浙江科技大学
+- ✨ 正处在青春年华
+- ⚙️ 一个不厉害的AI全栈开发者
+- 🐢 一个不太聪明的学生
+- 📚 技术栈: Java / Spring Boot / Python / MySQL / Redis / RabbitMQ / Nacos / Gateway / HTML-CSS-JS
+
+## Other
+
+| CRUD | OBSERVE | TRY |
+|---|---|---|
+| 彻查原理/瞄准为什么 | 保持好奇 | 你也行 |
+
+<samp>仍在学习中</samp>
+
+## Transmission
+
+<div align="center">
+
+想看看线上的我?
+
+[个人主页](https://linuxlemonserver.online/) · [Bilibili](https://space.bilibili.com/1793971509) · [发邮件](mailto:297761464@qq.com)
+
+> 个人主页仍在备案中
+
+</div>
