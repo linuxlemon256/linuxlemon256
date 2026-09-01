@@ -6,7 +6,7 @@
 
 </div>
 
-# Who am I?
+# ❓ Who am I?
 ## Maybe
 🐍
 ```python
@@ -24,7 +24,7 @@ public class linuxlemon256 {
   private String roleTwe = "AI全栈开发者"
 }
 ```
-### *point*
+### ✅ *point*
 > 热爱技术，学习 -> 复现 -> 添油加醋
 
 ## Summary
@@ -35,7 +35,7 @@ public class linuxlemon256 {
 - 🐢 一个不太聪明的学生
 - 📚 技术栈: Java / Spring Boot / Python / MySQL / Redis / RabbitMQ / Nacos / Gateway / HTML-CSS-JS
 
-## Other
+## 📝 Other
 
 | CRUD | OBSERVE | TRY |
 |---|---|---|
@@ -43,11 +43,11 @@ public class linuxlemon256 {
 
 <samp> ⚡ 仍在学习中</samp>
 
-## Joke
+## 🐛 Joke
 
 定期"跳动",心跳没了,别人可找过来可找不到
 
-## Transmission
+## 💬 Transmission
 
 <div align="center">
 
