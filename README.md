@@ -60,6 +60,4 @@ public class linuxlemon256 {
 
 [个人主页](https://www.linuxlemonserver.online/) · [Bilibili](https://space.bilibili.com/1793971509) · [发邮件](mailto:297761464@qq.com)
 
-> 个人主页仍在备案中
-
 </div>
