@@ -33,7 +33,6 @@ public class linuxlemon256 {
 
 ## 📦 Summary
 - 🧠 linuxlemon256
-- 📖 浙江科技大学
 - ✨ 正处在青春年华
 - ⚙️ 一个不厉害的AI全栈开发者
 - 🐢 一个不太聪明的学生
