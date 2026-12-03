@@ -97,8 +97,12 @@ public class LinuxLemon256 {
 ### `linuxlemon256@github:~$ htop --github`
 
 <div align="center">
-  <img height="155" src="https://github-readme-stats.vercel.app/api?username=linuxlemon256&show_icons=true&hide_border=true&bg_color=0D1117&title_color=2563EB&icon_color=2563EB&text_color=C9D1D9" alt="GitHub Stats" />
-  <img height="155" src="https://github-readme-stats.vercel.app/api/top-langs/?username=linuxlemon256&layout=compact&hide_border=true&bg_color=0D1117&title_color=2563EB&text_color=C9D1D9" alt="Top Languages" />
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=linuxlemon256&theme=github_dark" alt="GitHub Stats" />
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=linuxlemon256&theme=github_dark" alt="Top Languages" />
+</div>
+
+<div align="center">
+  <img height="200" src="https://streak-stats.demolab.com?user=linuxlemon256&hide_border=true&background=0D1117&ring=2563EB&fire=2563EB&currStreakLabel=2563EB&sideLabels=2563EB&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E" alt="GitHub Streak" />
 </div>
 
 ---
